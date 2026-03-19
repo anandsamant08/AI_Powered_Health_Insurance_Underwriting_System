@@ -1,0 +1,27 @@
+{
+  "run_id": "20260315_154412",
+  "generated_at": "2026-03-15T16:01:58.935938",
+  "total_policies": 23,
+  "avg_loss_ratio": 0.9827,
+  "total_gwp": 38917806.0,
+  "total_incurred": 40473812.0,
+  "current_premium": 61419655.82,
+  "recommended_premium": 57385288.0,
+  "premium_delta": -4034367.82,
+  "under_quote_count": 0,
+  "over_quote_count": 20,
+  "anomaly_count": 21,
+  "estimated_savings": 64484565.25,
+  "savings_pct": 29.29,
+  "bucket_distribution": {
+    "preventive": 13,
+    "referral": 5,
+    "stp": 5
+  },
+  "risk_distribution": {
+    "High": 12,
+    "Medium": 8,
+    "Low": 2,
+    "Very High": 1
+  }
+}

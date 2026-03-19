@@ -1,0 +1,43 @@
+ZURICH KOTAK GENERAL INSURANCE
+Executive Summary — Group Health Underwriting Portfolio
+Generated: 15 March 2026, 16:01
+Method: Rule-Based Fallback
+Policies Analysed: 23
+======================================================================
+
+## 1. Portfolio Health Assessment
+
+The portfolio of 23 group health policies presents a elevated aggregate risk profile (avg LR 98.3%). The Preventive bucket (13 policies) is the primary driver of deterioration, with 13 policies rated High or Very High risk. Total incurred claims ₹40,473,812 against GWP ₹38,917,806 demand proactive corrective action.
+
+## 2. Premium Correction Opportunities
+
+The AI engine identifies a net premium adjustment of ₹-4,034,368. 0 policies are actively under-quoted, exposing Zurich Kotak to unrecovered loss provisions. Implementing actuarially calibrated loadings will improve the combined ratio. 20 policies carry over-quoting risk, presenting retention discount headroom.
+
+## 3. Anomaly Detection Findings
+
+21 policies flagged for abnormal claim patterns including LR outliers, diagnosis clustering, and age-band concentration risks. Mandatory clinical review and underwriting referral required before renewal terms are finalised; independent audits can recover 15–25% of excess claim costs.
+
+## 4. Sales Pitch Points
+
+• AI-Powered Precision Pricing: Renewal quotes calibrated to actual burn cost and demographic profile — not generic benchmarks — providing defensible, data-backed quotation rationales.
+• Preventive Care ROI: Structured wellness programmes reduce projected claim costs ₹220,189,032 → ₹155,704,477, delivering ₹64,484,565 in savings (29.3% reduction).
+• Proactive Anomaly Management: Early identification of 21 anomalous accounts prevents runaway loss ratios and protects corporate client relationships.
+• Transparent Quotation Methodology: Every renewal quote includes a full AI-generated rationale with IBNR loading factors, burn cost calculations, and demographic risk scores.
+• Strategic Health Partnership: Beyond coverage — we improve workforce health outcomes through chronic disease management, preventive screenings, and wellness coaching, reducing absenteeism and boosting productivity.
+
+## 5. Cost Savings Achieved in Claims
+
+Projected Claim Cost WITHOUT Preventive Programme: ₹220,189,032
+Projected Claim Cost WITH Preventive Programme: ₹155,704,477
+Estimated Claim Cost Savings: ₹64,484,565 (29.3% reduction)
+
+Three savings mechanisms drive this result: (1) Early Detection — annual health screenings and diagnostic camps identify high-cost conditions before emergency hospitalisation, reducing acute claim frequency by 18–22%. (2) Chronic Disease Management — structured programmes for diabetes, hypertension, and cardiac conditions in the 40–60 age band lower recurring claim costs by 15–25% through medication adherence and lifestyle modification. (3) Lifestyle Programmes — vaccination drives, mental health support, and musculoskeletal wellness initiatives reduce preventable hospitalisation episodes, cutting claim count per 1,000 lives by approximately 12%.
+
+## 6. Recommended Actions
+
+1. IMMEDIATE (Week 1–2): Issue corrective loading notices for all 0 under-quoted policies; initiate mandatory clinical review for 21 anomaly-flagged accounts before renewal terms are confirmed.
+2. SHORT-TERM (Month 1): Present preventive programme proposals with quantified ROI projections to all Preventive bucket clients; target ₹64,484,565 in demonstrable claim savings as the central sales narrative.
+3. MEDIUM-TERM (Quarter 1): Deploy wellness and chronic disease management programmes across all High and Very High risk accounts; establish quarterly claim performance reviews with corporate HR teams to track loss ratio trajectory and demonstrate ongoing partnership value.
+
+======================================================================
+CONFIDENTIAL — For internal use by Underwriting and Sales Leadership only

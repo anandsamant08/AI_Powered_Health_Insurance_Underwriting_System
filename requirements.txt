@@ -1,0 +1,28 @@
+# Zurich Kotak AI Underwriting Analytics System
+# ================================================
+# Install with: pip install -r requirements.txt
+
+# Core data processing
+pandas>=2.0.0
+numpy>=1.26.0
+openpyxl>=3.1.2
+xlrd>=2.0.1
+
+# LLM integration
+openai>=1.30.0
+
+# Folder monitoring
+watchdog>=4.0.0
+
+# Dashboard / visualisation
+streamlit>=1.35.0
+plotly>=5.22.0
+altair>=5.3.0
+
+# Utilities
+python-dotenv>=1.0.1
+tqdm>=4.66.0
+
+# Dev / notebook
+jupyter>=1.0.0
+ipykernel>=6.29.0
